@@ -1,8 +1,4 @@
 
-* {
-    box-sizing: border-box;
-}
-
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -34,8 +30,7 @@ header h1 {
     margin: 0;
 }
 
-main {
-    width: 90%;
+main.container {
     max-width: 760px;
     margin: 45px auto;
 }
@@ -62,39 +57,35 @@ main {
     color: #68756a;
 }
 
-.item {
-    background-color: white;
+.accordion-item {
     border: 1px solid #dce5d9;
-    border-radius: 10px;
-    margin-bottom: 13px;
+    border-radius: 8px !important;
     overflow: hidden;
+    margin-bottom: 12px;
 }
 
-.pergunta {
-    width: 100%;
-    padding: 20px;
-    border: none;
-    background-color: white;
+.accordion-button {
     color: #254b38;
-    text-align: left;
-    font-size: 16px;
     font-weight: bold;
-    cursor: pointer;
+    padding: 20px;
+    background-color: white;
 }
 
-.pergunta:hover {
+.accordion-button:not(.collapsed) {
+    color: #254b38;
     background-color: #edf4e9;
+    box-shadow: none;
 }
 
-.resposta {
-    display: none;
-    padding: 0 20px 18px;
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: #dce5d9;
+}
+
+.accordion-body {
     color: #58665a;
     line-height: 1.7;
-}
-
-.resposta.aberta {
-    display: block;
+    background-color: white;
 }
 
 footer {
@@ -115,7 +106,7 @@ footer {
         font-size: 23px;
     }
 
-    .pergunta {
+    .accordion-button {
         font-size: 15px;
     }
 }
