@@ -1,0 +1,61 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+.logo {
+  color: #e50914;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+h1 {
+  font-weight: bold;
+}
+.accordion {
+  max-width: 950px;
+  margin: auto;
+  --bs-accordion-color: #fff;
+  --bs-accordion-bg: #2d2d2d;
+  --bs-accordion-btn-color: #fff;
+  --bs-accordion-btn-bg: #2d2d2d;
+  --bs-accordion-active-color: #fff;
+  --bs-accordion-active-bg: #2d2d2d;
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-border-color: #000;
+}
+.accordion-item {
+  margin-bottom: 8px;
+}
+.accordion-button {
+  font-size: 22px;
+  padding: 24px;
+}
+.accordion-button:hover {
+  background-color: #414141;
+}
+.accordion-button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -4px;
+}
+.accordion-button::after {
+  background-image: none;
+  content: '+';
+  font-size: 36px;
+  line-height: 20px;
+  width: auto;
+  height: auto;
+}
+.accordion-button:not(.collapsed)::after {
+  background-image: none;
+  transform: rotate(45deg);
+}
+.accordion-body {
+  border-top: 1px solid black;
+  font-size: 20px;
+  padding: 24px;
+}
+footer, footer a {
+  color: #aaa;
+  font-size: 14px;
+}
